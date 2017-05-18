@@ -24,13 +24,14 @@ The setup information is under: Python for Visual Studio Code
 1.	Make sure that both your data file as well as your python code is in Python’s working directory.
 
 The following commands can be used:
-•	To check which folder location is the current working directory
+
+### •	To check which folder location is the current working directory
 
 import os
 
 os.getcwd()
 
-•	To change your working directory to a desired file location
+### •	To change your working directory to a desired file location
  
 import os
 
