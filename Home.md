@@ -40,13 +40,14 @@ The name of the python code file and an explanation about what are the functions
 •	This code simply splits your master excel sheet into no of different excel sheets.
 •	The split is performed based on the column name a user specifies in the code.
 •	The structure of the input and the output files are the same.
-INPUT FILE:
-Student ID	Department	Assignment 1	Assignment 2	Total
-1	CS	10	10	20
-2	ischool	6	8	14
-3	CS	7	4	11
-4	CS	5	8	13
-5	Ischool	5	9	14
+
+# INPUT FILE:
+# Student ID	Department	Assignment 1	Assignment 2	Total
+# 1	CS	10	10	20
+# 2	ischool	6	8	14
+# 3	CS	7	4	11
+# 4	CS	5	8	13
+# 5	Ischool	5	9	14
 
 OUTPUT FILES:
 Student ID	Department	Assignment 1	Assignment 2	Total
