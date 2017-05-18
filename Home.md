@@ -19,7 +19,7 @@ https://www.visualstudio.com/downloads/
 https://docs.continuum.io/anaconda/ide_integration
 The setup information is under: Python for Visual Studio Code
 
-#Steps before running the code
+# Steps before running the code
 
 1.	Make sure that both your data file as well as your python code is in Python’s working directory.
 
